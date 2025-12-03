@@ -1,0 +1,11 @@
+img {
+    max-width: 50px;
+}
+
+/* seletor de classse */
+.social {
+    text-decoration: none;
+    display: inline-flex; /* Texto e a imagem no mesmo eixo */
+    align-items: center; /* Centraliza os itens na vertical */
+    gap: 3px; /* Espaçamento */
+}

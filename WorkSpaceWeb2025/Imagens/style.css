@@ -1,0 +1,36 @@
+img {
+    max-width: 100%;
+}
+
+img.lenghts {
+    width: 200px;
+    height: 80px;
+}
+
+img.img-car{
+    display: block;
+    margin: auto;
+}
+
+div.img-center {
+    text-align: center;
+}
+
+#circular {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+
+div.img-flex {
+    display: flex;
+    justify-content: center;
+}
+
+div {
+    width: 300px;
+    height: 150px;
+    background: lightgray;
+    border: 5px solid yellowgreen;
+    padding-top: 10px;
+}

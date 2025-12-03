@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hidden</title>
+</head>
+<body>
+    <div>
+        <span>Saldo: </span>
+        <span id="saldo" hidden>R$ 2.000</span>
+    </div>
+
+    <button id="button" 
+            type="button">
+            Exibir
+    </button>
+
+    <script>
+        button.addEventListener('click', event => {
+            const isHidden = saldo.getAttribute('hidden')
+            
+            if (isHidden != null) {
+                saldo.removeAttribute('hidden')
+                button.innerHTML = "Ocultar"
+            } else {
+                saldo.setAttribute('hidden', 'hidden')
+                button.innerHTML = "Exibir"
+            }
+        });
+    </script>
+</body>
+</html>

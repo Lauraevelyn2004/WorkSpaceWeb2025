@@ -1,0 +1,130 @@
+/* CSS Reset */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+/* CSS Reset - FIM */
+/* Seletor universal */
+/* * {
+    padding: 1px;
+    margin: 1px;
+} */
+
+/* Combinadores */
+h1, p, li, a {
+    color: gray;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+#first {
+    font-size: 20px;
+    text-indent: 20px;
+}
+
+/* Pseudo elemento */
+#first::first-letter {
+    font-size: 32px;
+}
+/* #first::spelling-error {
+    color: red;
+} */
+
+.highlight {
+    color: orange;
+    font-weight: bold;
+}
+
+/* Tag.Classe */
+li.highlight {
+   font-weight: normal;
+}
+
+/* Combinador desdentente */
+li em {
+   color: lightblue;
+   text-decoration: underline;
+} 
+
+/* Combinador filho */
+li > em {
+   text-transform: uppercase;
+}
+
+/* Próximo irmão imediato */
+/* p + p {
+    color: darkred;
+} */
+
+/* Próximos irmãos */
+p ~ p {
+    color: darkred;
+}
+
+div {
+    background-color: azure;
+}
+
+/* Pseudo classes - estilisar baseado em estados */
+/* seletor:pseudo-class */
+a:visited {
+    color: green;
+}
+
+a:hover {
+    color: blue;
+    text-decoration: none;
+}
+
+a:active {
+    font-size: 1.2rem;
+}
+
+h1 ~ p > em {
+    color: white;
+    background-color: black;
+}
+
+hr + p > a:hover {
+    color: white;
+    background-color: black;
+}

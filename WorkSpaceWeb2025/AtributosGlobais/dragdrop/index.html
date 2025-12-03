@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atributos draggable e dropzone</title>
+
+    <style>
+        p {
+            background-color: lightgray;
+            display: inline;
+        }
+
+        div {
+            margin-top: 25px;
+            width: 150px;
+            height: 150px;
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body >
+    <p id="par" 
+       draggable="true">
+        Um texto para ser clicado e arrastado.
+    </p>
+
+    <div id="drop" 
+         dropzone="move"
+         style="border: 1px solid black">
+    </div>
+
+    <script>
+        par.addEventListener('dragstart', event => {
+            event.dataTransfer.setData('id', 
+                event.target.id);
+            
+            // alert(event)
+        });
+
+        drop.addEventListener('dragover', event => {
+            event.preventDefault()
+            // alert(event)
+        });
+
+        drop.addEventListener('drop', event => {
+            // alert(event)
+            const idPar = event.dataTransfer.getData('id')
+            const element = document.getElementById(idPar)
+            const action = drop.getAttribute('dropzone');
+
+            if (action == 'copy') {
+                const clonePar = element.cloneNode(true);
+                clonePar.removeAttribute('draggable')
+                drop.appendChild(clonePar);
+            } else if (action == 'move') {
+                drop.appendChild(element);
+            }
+        });
+    </script>
+</body>
+</html>

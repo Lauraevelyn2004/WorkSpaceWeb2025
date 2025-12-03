@@ -1,0 +1,62 @@
+div {
+    width: 80vw;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 20px;
+    margin: auto;
+    background: gainsboro;
+    gap: 20px;
+}
+
+h1 {
+    grid-column: 1 / -1;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+@media screen and (max-width: 900px) {
+    h1 {
+        background: lightsalmon;
+    }
+
+    div {
+        width: 90vw;
+        padding: 10px;
+        background: lightskyblue;
+        grid-template-columns: 1fr;
+    }
+
+    p {
+        font-size: 20px;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    body {
+        background: gray;
+    }
+
+    div {
+        width: 60vw;
+    }
+}
+
+@media screen and (min-width: 600px) and (max-width: 800px) {
+    p {
+        background: yellow;
+        padding: 20px;
+    }
+}
+
+@media print {
+    div {
+        grid-template-columns: 1fr;
+    }
+
+    img {
+        display: none;
+    }
+}

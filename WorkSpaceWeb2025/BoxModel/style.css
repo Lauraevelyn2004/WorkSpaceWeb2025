@@ -1,0 +1,42 @@
+div.externa {
+    /* width: 300px;
+    height: 200px; */
+    background: lightgray;
+    /* margin: 50px 0px 0px 20px;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    
+    border: solid yellowgreen;
+    border-top-width: 5px;
+    border-bottom-width: 2px;
+    border-left-width: 10px;
+    border-right-width: 0px; */
+    display: inline;
+}
+
+div.interna {
+    width: 280px;
+    height: 180px;
+    background: lightsalmon;
+
+    border: solid blueviolet;
+    border-width: 5px 1px;
+    border-left: 10px dotted blueviolet;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    font-size: 16px;
+    border: 2px solid red;
+}
+
+a {
+    color: inherit;
+}
+
+h1 {
+   display: grid;
+}

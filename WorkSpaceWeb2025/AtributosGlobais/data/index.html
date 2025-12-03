@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atributo Global data-*</title>
+</head>
+<body>
+    <h1>Meu Select</h1>
+    <select id="carros" name="carros">
+        <option data-pk="-1" value="default">Escolha um carro</option>
+        <option data-pk="1" data-fkmontadora="2" value="celta">Celta</option>
+        <option data-pk="2" value="fiesta">Fiesta</option>
+        <option data-pk="3" value="gol">Gol</option>
+        <option data-pk="4" value="palio">Pálio</option>
+        <option data-pk="5" value="uno">Uno</option>
+    </select>
+
+    <script>
+        document.querySelectorAll('option').forEach(opt => {
+            console.log(
+                opt.value, 
+                'PK:', opt.dataset.pk, 
+                'PK:', opt.dataset.fkmontadora);
+        });
+    </script>
+</body>
+</html>

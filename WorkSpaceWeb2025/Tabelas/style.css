@@ -1,0 +1,36 @@
+table, th, td {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-collapse: collapse;
+    border: solid 1px black;
+    padding: 5px;
+}
+
+th, td {
+    border-bottom: solid 1px lightgray;
+}
+
+thead {
+    background-color: green;
+    color: white;
+}
+
+.idade {
+    text-align: center;
+    border-right: solid 1px lightgray;
+}
+
+.nome {
+    border-right: solid 1px lightgray;
+}
+
+tfoot tr td {
+    border-bottom: solid 1px black;
+}
+
+/* tfoot tr td p {
+    font-size: 12px;
+} */
+
+#ptfoot {
+    font-size: 12px;
+}

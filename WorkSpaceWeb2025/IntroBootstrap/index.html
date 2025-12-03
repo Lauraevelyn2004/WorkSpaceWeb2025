@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introdução ao Bootstrap</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+    <main class="container">
+        <div class="row justify-content-center">
+            <form class="col-4 align-self-center" 
+                  action="#" 
+                  method="GET">
+
+            <div class="mb-3">
+                <label class="form-label" for="emailId">Email</label>
+                <input class="form-control" type="email" id="emailId" name="email">
+                <div class="form-text">Nunca compartilharemos seu email</div>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label" for="pwId">Senha</label>
+                <input class="form-control" type="password" id="pwId" name="pw">
+            </div>
+            
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" 
+                    name="aceite" id="aceiteId">
+                <label class="form-check-label" for="aceiteId">
+                    Aceito os termos e condições</label>
+            </div>
+            
+            </form>
+        </div>
+    </main>
+</body>
+</html>

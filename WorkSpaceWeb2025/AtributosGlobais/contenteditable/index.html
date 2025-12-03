@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contenteditable</title>
+</head>
+<body>
+    <p id="p-editavel" spellcheck="false" contenteditable="true">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime iure cupiditate asperiores beatae numquam ab unde distinctio neque nobis enim. Accusantium facilis optio, autem doloribus architecto earum amet impedit animi.
+    </p>
+
+    <p id="p-nao-editavel" spellcheck="true" contenteditable="true">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nobis id, harum et quisquam dicta rem repellat non dolor incidunt velit numquam, repudiandae tenetur aspernatur? Iste quaerat voluptate laboriosam aut similique.
+    </p>
+
+    <form action="teste.php" method="GET">
+        <input name="PK" type="hidden" value="8000">
+        <input name="nome" type="text" value="Emerson">
+        <input name="tel" type="text" value="(35)99999)">
+        <input type="submit" value="Manda">
+    </form>
+
+    <script>
+        const pEditavel = document.getElementById("p-editavel");
+        const pNaoEditavel = document.getElementById("p-nao-editavel");
+
+        pEditavel.addEventListener('focusout', e => {
+            //alert(pEditavel.innerHTML)
+            pNaoEditavel.innerHTML = pEditavel.innerHTML
+        });
+    </script>
+</body>
+</html>
